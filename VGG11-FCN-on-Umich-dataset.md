@@ -18,11 +18,11 @@ Eval: salt, AP: 0.0263157894737 \
 mAP: 0.102301002037\
 \
 \
-[[https://github.com/liuyanqi/pytorch/image/net.png|alt=octocat]]
+[[https://github.com/liuyanqi/pytorch/blob/master/image/net.png|alt=octocat]]
 ## Parameter for each network
 Vgg11: 248M\
 vgg16: 253M\
 ResNet: 25.5M\
 Squeezenet: 10M\
 
-[[https://github.com/liuyanqi/pytorch/image/unnamed.jpg|alt=octocat]]
+[[https://github.com/liuyanqi/pytorch/blob/master/image/unnamed.jpg|alt=octocat]]
