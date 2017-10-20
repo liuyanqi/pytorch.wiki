@@ -25,4 +25,12 @@ vgg16: 253M\
 ResNet: 25.5M\
 Squeezenet: 10M\
 
+## resnet50 heatmap
+[[https://github.com/liuyanqi/pytorch/blob/master/image/resnet50.png|alt=octocat]]
+
+## resnet50 heatmap too accurate
+[[https://github.com/liuyanqi/pytorch/blob/master/image/resnet50_bad.png|alt=octocat]]
+[[https://github.com/liuyanqi/pytorch/blob/master/image/resnet50_too_acc.png|alt=octocat]]
+
+## reference
 [[https://github.com/liuyanqi/pytorch/blob/master/image/unnamed.jpg|alt=octocat]]
