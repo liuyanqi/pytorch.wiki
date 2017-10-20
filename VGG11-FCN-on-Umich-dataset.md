@@ -1,6 +1,6 @@
 Time elapsed: 0.00449895858765 for testing one image
 
-Eval: downy, AP: 0.0
+Eval: downy, AP: 0.0 \
 Eval: toy, AP: 0.00273224043716
 Eval: blue_cup, AP: 0.0
 Eval: coke, AP: 0.0
