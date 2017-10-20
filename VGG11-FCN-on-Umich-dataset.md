@@ -1,3 +1,4 @@
+## evaluation
 Time elapsed: 0.00449895858765 for testing one image
 
 Eval: downy, AP: 0.0 \
@@ -19,7 +20,7 @@ mAP: 0.102301002037\
 \
 \
 [[https://github.com/liuyanqi/pytorch/blob/master/image/net.png|alt=octocat]]
-## Parameter for each network
+## Parameter for each network with FCN
 Vgg11: 248M\
 vgg16: 253M\
 ResNet: 25.5M\
